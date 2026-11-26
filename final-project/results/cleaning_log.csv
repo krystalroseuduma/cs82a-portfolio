@@ -1,6 +1,0 @@
-Step,Before,Removed,Remaining,Reason
-Comparable category,8494,8108,386,Exclude other product categories
-Valid price and flag,386,0,386,Require positive finite USD price and a 0/1 label
-Explicit 50 mL,386,136,250,Exclude other volumes or sizes without an explicit mL amount
-Standard package,250,3,247,Exclude refill-only sizes; refillable jars can remain
-Not labeled Mini,247,1,246,Exclude one conflicting Mini listing despite its 50 mL size
