@@ -1,0 +1,14 @@
+{
+  "n_nonexclusive": 190,
+  "n_exclusive": 56,
+  "mean_nonexclusive": 87.94473684210526,
+  "mean_exclusive": 42.62410714285714,
+  "difference_exclusive_minus_nonexclusive": -45.320629699248116,
+  "ci_low": -55.63524232533804,
+  "ci_high": -35.00601707315819,
+  "t": -8.655572333485116,
+  "df": 239.00982056089245,
+  "p": 7.35547197859813e-16,
+  "shared_brands": 10,
+  "equal_brand_difference": 3.383333333333333
+}
